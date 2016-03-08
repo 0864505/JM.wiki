@@ -1,5 +1,12 @@
 **# Prototype 2**
 
+**Planning**
+Dit is nu het tweede Arduino prototype waar we als team door willen gaan op het vorige prototype met een vervolg stap.
+
+**Doel**
+Met het vorige prototype hebben we Arduino iets laten meten en monitoren. Met dit prototype willen we Arduino iets laten doen.
+
+**Concept**
 Bij het vorige prototype hebben we gekeken hoe we een element kunnen laten reageren aan de hand van een variabele die verandert. Bij ons concept is het idee dat het raam (een motortje) reageert op verschillende temperatuur metingen. Het verschil in temperatuur metingen hebben we met het vorige prototype gedaan en nu willen we een motortje gaan prototypen. Bij ons uiteindelijke concept is dit het element wat het raam open en dicht gaat doen aan de hand van de temperatuur metingen. 
 
 Hieronder kan je alvast een schematische schets zien hoe het zou kunnen gaan werken.
