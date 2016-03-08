@@ -4,4 +4,4 @@ Voor ons idee zijn we begonnen met het kijken of we een prototype kunnen bouwen 
 
 We maken nu een arduino prototype waarin we Led-lichten laten knipperen aan de hand van de hoogte de voltage. 
 
-![](http://imgur.com/a/Lpb3u)
+![](http://i.imgur.com/ClZL6fN.jpg)
