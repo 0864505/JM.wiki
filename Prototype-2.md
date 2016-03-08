@@ -4,4 +4,4 @@ Bij het vorige prototype hebben we gekeken hoe we een element kunnen laten reage
 
 Hieronder kan je alvast een schematische schets zien hoe het zou kunnen gaan werken.
 ![schematische weergave motortje](http://i.imgur.com/Q2o8nK3.jpg)
-
+De servo zit vast aan het schanier waarmee het raam open en dicht ga. De motor stuurt de servo aan zoals wij handmatig doen op het filmpje
