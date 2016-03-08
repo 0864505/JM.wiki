@@ -18,6 +18,8 @@ We maken nu een prototype waarin we een motortje laten bewegen aan de hand van g
 
 _Het prototype werkend:_
 
+https://www.youtube.com/watch?v=BKc_z-u7AtA&feature=youtu.be
 
-
+![motor foto](http://i.imgur.com/Db3yxsL.jpg)
+![motor foto 2](http://i.imgur.com/1v3U7nM.jpg)
 
