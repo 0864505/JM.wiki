@@ -26,4 +26,8 @@ https://www.youtube.com/watch?v=BKc_z-u7AtA&feature=youtu.be
 
 ![motor foto](http://i.imgur.com/Db3yxsL.jpg)
 ![motor foto 2](http://i.imgur.com/1v3U7nM.jpg)
+![code foto](http://i.imgur.com/wLY8WGy.png)
 
+**Resultaten**
+
+Het is ons gelukt om het motortje te laten werken. Een volgende stap zou kunnen zijn om het interactief aan de hand van temperatuur (of een andere factor) wisselingen.
