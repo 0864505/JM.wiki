@@ -20,3 +20,13 @@ Bij deze schets kan je zien hoe wij het temperatuur meten in beeld heb bij het c
 We maken nu een prototype waarin we realtime de temperatuur gaan meten. 
 
 _Het prototype werkend:_
+
+https://www.youtube.com/watch?v=u5VZO0Ar80E&feature=youtu.be
+
+![1](http://i.imgur.com/JYfrdCs.jpg)
+![](http://i.imgur.com/jwiuL0W.jpg)
+![](http://i.imgur.com/SKUmNHW.png)
+
+**Resultaten**
+
+Het is ons gelukt de realtime temperatuur te meten. Het was in het begin wel heel veel gezoek naar de juiste code en het omreken naar de juiste celsius. De volgende stap is om de Arduino een actie te laten uit voeren aan de hand van een meting.
