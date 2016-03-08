@@ -10,7 +10,7 @@ Voor ons idee zijn we begonnen met het kijken of we een prototype kunnen bouwen 
 ### **Prototype**
 We maken nu een Arduino prototype waarin we Led-lichten laten knipperen aan de hand van de hoogte de voltage. 
 
-**Het prototype werkend**
+**Het prototype werkend:**
 https://www.youtube.com/watch?v=YgFhElIZPLI&feature=youtu.be
 
 ![](http://i.imgur.com/ClZL6fN.jpg)
