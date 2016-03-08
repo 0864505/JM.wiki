@@ -5,7 +5,7 @@ Steden zijn niet zuinig en schoon genoeg. Hiervoor moet een oplossing worden bed
 Dit kan dan bijvoorbeeld door het weggooien van afval aantrekkelijker te maken of rewards te geven waardoor mensen hun afval wel in de prullenbakken gooien en niet op straat. Een andere oplossing is binnen het huishouden zuiniger te werk gaan. Dit kan bijvoorbeeld met een meter die bepaalde gegevens bijhoud en op tijd iets uit of juist aan zet zodat de bewoner hierdoor geld bespaart. 
 Door dit te realiseren willen wij ons gaan focussen op het zuiniger worden binnen het huishouden. Een idee binnen dit gebied kan in alle huishoudens worden gebruikt en kan grote voordelen hebben voor mensen en hierdoor veel geld besparen + bepaalde handelingen kunnen vanzelf gaan (bijv. de verwarming past zichzelf aan op jouw lichaamstemperatuur).
 
-# **Ideeën **
+# **Ideeën**
 Een licht dimmer met sensor: het licht gaat langzaam weer uit wanneer er geen persoon meer in de kamer is. Hierdoor hoeft de persoon nooit meer het licht aan of uit te doen en bespaart de gebruiker veel energie.
 
 Muziek volger: het bovenstaande idee maar dan met muziek. Alle boxen in jouw huis gaan aan wanneer jij er in de buurt komt en de boxen gaan uit wanneer je er van weg loopt.
