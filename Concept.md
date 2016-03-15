@@ -46,3 +46,4 @@ Met de Arduino chip gaan de ramen automatisch open wanneer het te warm of te kou
 Bijvoorbeeld ik stel in dat ik het 22 graden wil hebben. Het is binnen 19 graden en buiten 25 graden. Hierdoor gaan de ramen open zodat het binnen opwarmt en hierdoor geen verwarming nodig is. De Arduino chip is gelinkt met de thermometer die de verwarming uit en aan kan zetten. Hierdoor kan de Arduino chip de verwarming uitschakelen of inschakelen via de thermometer wanneer nodig. Met dit concept bespaart de gebruiker veel stook kosten en wordt er meer gebruik gemaakt van de natuur.
 
 ![concept blabla](http://i.imgur.com/qr0O8Dl.jpg)
+![](http://i.imgur.com/ftl5g0W.jpg)
