@@ -18,4 +18,8 @@ Het prototype werkend: linkkkkkkkk
 
 **Resultaten**
 
-Het is ons gelukt de Led-lichten te laten werken aan de hand van de hoogte van de voltage. De volgende stap is om de Arduino een actie te laten uit voeren, het liefst een motortje. Dit zou dan het raam kunnen aansturen.
+Het is ons niet gelukt om de precieze temperatuur te meten. We kregen de hele tijd waardes van rond de 1000 graden celsius te zien. De temperatuur meter reageerde ook niet op de omgevende temperatuur en schommelde willekeurig tussen verschillende waardes. 
+
+We hebben geprobeerd om te wisselen tussen temperatuur sensoren, verschillende codes, draadjes, de Arduino chip en zelfs tussen laptops.
+
+Na een paar uur proberen zonder resultaat hebben we ook een paar docenten gevraagd voor hulp. Volgens de docenten klopte de code en de opstelling maar helaas wisten zij ook niet wat er aan de hand was en hebben we het niet werkend kunnen maken volgens ons doel. 
