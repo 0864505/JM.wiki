@@ -8,11 +8,13 @@ Informatie winnen over het gebruik van het ontwerp, hoe het moet reageren en wat
 
 **Wat willen we testen?**
 
-_Wanneer moet het raam niet automatisch te werk gaan?_
+1. _Wanneer moet het raam niet automatisch te werk gaan?_
 
-_Wat verschillende voorkeuren zou het systeem kunnen hebben? Hoe zou dit samen kunnen gaan?_
+2. _Wat verschillende voorkeuren zou het systeem kunnen hebben? Hoe zou dit samen kunnen gaan? Hoe maken we het persoonlijk?_
 
-_
+3. _Hoe maken we het gebruikersvriendelijk, voornamelijk met kinderen_
+
+4. _Hoe maken we het makkelijker te besturen en installeren?_
 
 
 
