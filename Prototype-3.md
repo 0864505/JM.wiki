@@ -1,5 +1,3 @@
-**# Prototype 3**
-
 **Planning**
 
 Dit is nu het tweede Arduino prototype waar we als team door willen gaan op het vorige prototype met een vervolg stap.
