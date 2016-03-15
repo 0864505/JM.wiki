@@ -12,6 +12,8 @@ _Wanneer moet het raam niet automatisch te werk gaan?_
 
 _Wat verschillende voorkeuren zou het systeem kunnen hebben? Hoe zou dit samen kunnen gaan?_
 
+_
+
 
 
 
