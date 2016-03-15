@@ -13,6 +13,8 @@ Je eigen verwarming: doormiddel van een temperatuur sensor op de gebruiker zijn 
 **Natuurlijke verwarming:** met de Arduino chip gaan de ramen automatisch open wanneer het te warm of te koud is. Dit doe ik met een temperatuur sensor buiten en binnen het huis die gelinkt is aan de thermometer in het huis. 
 
 **Andere ideeën:**
+Verder hebben we ook andere ideeën besproken. Eén daarvan hebben we geformuleerd aan de hand van de 5 aspecten waaraan je je concept kunt beschrijven volgens de Unicom module.
+
 Reisplanner: 
 1. Augmentation: Hij geeft reis advies wanneer je moet vertrekken met de juiste route.
 2. Persoonlijk: Hij weet welk vervoersmiddel je het liefste hebt en hoe snel je bijv. fietst.
