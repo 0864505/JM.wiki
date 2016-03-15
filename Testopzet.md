@@ -19,11 +19,3 @@ Informatie winnen over het gebruik van het ontwerp, hoe het moet reageren en wat
 
 
 
-
-Lineare Ectuator
-
-Realisatie vasstellen: hoe zouden we het doen
-
-Ladder of enchantment + pivot
-
-Google: virtual glass
