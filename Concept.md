@@ -38,7 +38,7 @@ Decimeter: 
 Door de temperatuur buiten en binnen te meten en vergelijken kan de temperatuur op een natuurlijke manier geregeld worden.
 
 
-**## Concept**
+##**Concept**
 
 **Natuurlijke verwarming:** 
 
