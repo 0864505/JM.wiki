@@ -1,1 +1,1 @@
-Welcome to the JM wiki!
+http://www.productbookshelf.com/2014/09/the-design-of-enchantment/
