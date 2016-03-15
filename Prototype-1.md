@@ -1,6 +1,6 @@
 **Planning**
 
-Dit is ons eerste prototype en willen de temperatuur gaan meten
+Dit is ons eerste prototype en willen de temperatuur gaan meten.
 
 **Doel**
 
@@ -12,7 +12,7 @@ Binnen ons concept hebben we één belangrijk onderdeel en dat is het meten van 
 
 **Prototype**
 
-We maken nu een Arduino prototype waarin we de temperatuur gaan meten
+We maken nu een Arduino prototype waarin we de temperatuur gaan meten.
 
 Het prototype werkend: het is niet gelukt om het prototype te laten werken volgens ons doel.
 
