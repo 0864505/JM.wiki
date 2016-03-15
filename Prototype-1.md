@@ -12,9 +12,12 @@ Binnen ons concept hebben we één belangrijk onderdeel en dat is het meten van 
 
 **Prototype**
 
-We maken nu een Arduino prototype waarin we Led-lichten laten knipperen aan de hand van de hoogte de voltage.
+We maken nu een Arduino prototype waarin we de temperatuur gaan meten
 
-Het prototype werkend: linkkkkkkkk
+Het prototype werkend: het is niet gelukt om het prototype te laten werken volgens ons doel.
+
+![](http://i.imgur.com/woz30r3.png)
+![](http://i.imgur.com/qmGkE3R.jpg)
 
 **Resultaten**
 
