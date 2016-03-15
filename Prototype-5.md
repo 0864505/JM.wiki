@@ -1,5 +1,3 @@
-**Prototype 5**
-
 **Planning**
 
 Nu willen we verschillende voorgaande prototypes met elkaar combineren.
