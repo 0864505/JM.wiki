@@ -8,6 +8,10 @@ Informatie winnen over het gebruik van het ontwerp, hoe het moet reageren en wat
 
 **Wat willen we testen?**
 
+_Wanneer moet het raam niet automatisch te werk gaan?_
+
+_Wat verschillende voorkeuren zou het systeem kunnen hebben? Hoe zou dit samen kunnen gaan?_
+
 
 
 
