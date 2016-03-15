@@ -13,6 +13,7 @@ Je eigen verwarming: doormiddel van een temperatuur sensor op de gebruiker zijn 
 **Natuurlijke verwarming:** met de Arduino chip gaan de ramen automatisch open wanneer het te warm of te koud is. Dit doe ik met een temperatuur sensor buiten en binnen het huis die gelinkt is aan de thermometer in het huis. 
 
 **Andere ideeën:**
+
 Verder hebben we ook andere ideeën besproken. Eén daarvan hebben we geformuleerd aan de hand van de 5 aspecten waaraan je je concept kunt beschrijven volgens de Unicom module.
 
 Reisplanner: 
@@ -33,12 +34,15 @@ Decimeter: 
 ## **Gekozen richting:**
 
 **Hypothese**
+
 Door de temperatuur buiten en binnen te meten en vergelijken kan de temperatuur op een natuurlijke manier geregeld worden.
 
 
 **Concept**
 
-**Natuurlijke verwarming:** met de Arduino chip gaan de ramen automatisch open wanneer het te warm of te koud is. Dit doe ik met een temperatuur sensor buiten en binnen het huis die gelinkt is aan de thermometer in het huis. 
+**Natuurlijke verwarming:** 
+
+Met de Arduino chip gaan de ramen automatisch open wanneer het te warm of te koud is. Dit doe ik met een temperatuur sensor buiten en binnen het huis die gelinkt is aan de thermometer in het huis. 
 Bijvoorbeeld ik stel in dat ik het 22 graden wil hebben. Het is binnen 19 graden en buiten 25 graden. Hierdoor gaan de ramen open zodat het binnen opwarmt en hierdoor geen verwarming nodig is. De Arduino chip is gelinkt met de thermometer die de verwarming uit en aan kan zetten. Hierdoor kan de Arduino chip de verwarming uitschakelen of inschakelen via de thermometer wanneer nodig. Met dit concept bespaart de gebruiker veel stook kosten en wordt er meer gebruik gemaakt van de natuur.
 
 ![concept blabla](http://i.imgur.com/qr0O8Dl.jpg)
