@@ -17,7 +17,7 @@ Informatie winnen over het gebruik van het ontwerp, hoe het moet reageren en wat
 4. _Hoe maken we het makkelijker te besturen en installeren?_
 
 5. _Moet de celsius meter (buiten) in of uit de zon?_
-
+Dit gaan we doen door de celsius meter een tijdje in de zon te plaatsen en een tijdje uit de zon te plaatsen. De temperatuur vanuit buiten moet namelijk wel accuraat zijn.
 
 
 
