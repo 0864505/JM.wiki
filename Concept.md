@@ -1,5 +1,3 @@
-Welcome to the JM wiki!
-
 # **Intro**
 Steden zijn niet zuinig en schoon genoeg. Hiervoor moet een oplossing worden bedacht. Hoe krijgen we het voor elkaar dat mensen met behulp van een Arduino Kit zuiniger / schoner leven in een stad. 
 Dit kan dan bijvoorbeeld door het weggooien van afval aantrekkelijker te maken of rewards te geven waardoor mensen hun afval wel in de prullenbakken gooien en niet op straat. Een andere oplossing is binnen het huishouden zuiniger te werk gaan. Dit kan bijvoorbeeld met een meter die bepaalde gegevens bijhoud en op tijd iets uit of juist aan zet zodat de bewoner hierdoor geld bespaart. 
