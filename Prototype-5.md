@@ -15,3 +15,5 @@ Vorige keer hebben we de temperatuur gemeten met Arduino. Daarvoor hebben we het
 We maken nu een prototype waarin we het motortje gaan laten reageren op de temperatuur.
 
 Het prototype werkend: https://youtu.be/tpCXt3Ze5cw
+
+![](http://i.imgur.com/dI652oJ.png)
