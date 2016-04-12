@@ -16,4 +16,11 @@ We maken nu een prototype waarin we het motortje gaan laten reageren op de tempe
 
 Het prototype werkend: https://youtu.be/tpCXt3Ze5cw
 
+![](http://i.imgur.com/gXtULL8.jpg)
+
 ![](http://i.imgur.com/dI652oJ.png)
+
+
+**Resultaten**
+
+Het is ons gelukt de realtime temperatuur te meten. Het was in het begin wel heel veel gezoek naar de juiste code en het omreken naar de juiste celsius. De volgende stap is om de Arduino een actie te laten uit voeren aan de hand van een meting.
