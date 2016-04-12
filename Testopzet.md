@@ -6,8 +6,6 @@ Nu we ons concept duidelijk voor beeld hebben willen we een aantal elementen gaa
 
 Informatie winnen over het gebruik van het ontwerp, hoe het moet reageren en wat moet het wel en niet doen. 
 
-**Tests**
-
 **Test 1**
 
 _Wanneer moet het raam niet automatisch te werk gaan?_
