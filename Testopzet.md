@@ -22,6 +22,8 @@ _Wat verschillende voorkeuren zou het systeem kunnen hebben? Hoe zou dit samen k
 
 _Hoe maken we het gebruikersvriendelijk, voornamelijk met kinderen_
 
+In de buurt van elk raam plaatsen we een beweging sensor. Wanneer er geen beweging in de buurt van het raam is kan het raam open en dicht gaan. Wanneer er wel beweging is kan het raam niet open en of dicht.
+
 **Test 4**
 
 _Hoe maken we het makkelijker te besturen en installeren?_
