@@ -15,4 +15,12 @@ Toen het ontwerp gemaakt was moesten we een houtsoort kiezen. Onze keuze was een
 **Resultaat**
 Het huisje is goed gelukt. Omdat we de ruimtes tussen de inkepingen iets te breed waren moesten we als nog houtlijm gebruiker om het huisje in elkaar te zetten. Het is was namelijk de bedoeling dat de inkepingen in elkaar zouden klemmen.
 
+![](http://i.imgur.com/EVR2COu.jpg)
+
+![](http://i.imgur.com/puAT1CG.jpg)
+
+![](http://i.imgur.com/ZvckiiP.jpg)
+
+![](http://i.imgur.com/vYgNSVO.jpg)
+
 ![](http://i.imgur.com/9T6yab8.jpg)
