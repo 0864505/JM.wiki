@@ -10,3 +10,5 @@ Voor de workshop hebben we besloten om lasercutting te volgen. We hebben dit gek
 
 **Resultaat**
 Het huisje is goed gelukt. Omdat we de ruimtes tussen de groeven iets te breed waren moesten we als nog houtlijm gebruiker om het huisje in elkaar te zetten.
+
+![](http://i.imgur.com/9T6yab8.jpg)
