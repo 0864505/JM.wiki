@@ -8,13 +8,25 @@ Informatie winnen over het gebruik van het ontwerp, hoe het moet reageren en wat
 
 **Tests**
 
-1. _Wanneer moet het raam niet automatisch te werk gaan?_
+**Test 1**
 
-2. _Wat verschillende voorkeuren zou het systeem kunnen hebben? Hoe zou dit samen kunnen gaan? Hoe maken we het persoonlijk?_
+_Wanneer moet het raam niet automatisch te werk gaan?_
 
-3. _Hoe maken we het gebruikersvriendelijk, voornamelijk met kinderen_
+Deze keuze willen we graag bij de gebruiker laten. We hebben van verschillende mensen gehoord dat ze het heel fijn vinden dat de ramen automatisch opengaan. Ook was het zo dat de mensen het fijn vinden om het af en toe zelf handmatig te doen zodat het voelt dat je er zelf controle over hebt.
 
-4. _Hoe maken we het makkelijker te besturen en installeren?_
+We hebben er daarom voor gekozen dat er een aan/uit switch moet komen waarmee je het systeem op standby kan zetten wanneer de gebruiker dit wilt. 
+
+**Test 2**
+
+_Wat verschillende voorkeuren zou het systeem kunnen hebben? Hoe zou dit samen kunnen gaan? Hoe maken we het persoonlijk?_
+
+**Test 3**
+
+_Hoe maken we het gebruikersvriendelijk, voornamelijk met kinderen_
+
+**Test 4**
+
+_Hoe maken we het makkelijker te besturen en installeren?_
 
 **Test 5**
 
