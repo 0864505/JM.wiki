@@ -23,4 +23,4 @@ Het prototype werkend: https://youtu.be/tpCXt3Ze5cw
 
 **Resultaten**
 
-Het is ons gelukt de realtime temperatuur te meten. Het was in het begin wel heel veel gezoek naar de juiste code en het omreken naar de juiste celsius. De volgende stap is om de Arduino een actie te laten uit voeren aan de hand van een meting.
+In het begin hadden we moeite met de juiste code. Aangezien we beide geen developers zijn was dit voor ons moeilijk om de goede code te vinden. Achteraf was er maar een kleine aanpassing nodig in de code om het werkend te laten maken. Wat hier nog wel van tegenvalt is dat het een loop is en dat het raam dus steeds 180 graden draait als het boven de 19 graden is. Verder is dit een geslaagd prototype richting de expo.
