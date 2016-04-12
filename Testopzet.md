@@ -32,6 +32,8 @@ In de buurt van elk raam plaatsen we een beweging sensor. Wanneer er geen bewegi
 
 _Hoe maken we het makkelijker te besturen en installeren?_
 
+Meer en deel gaat automatisch. Aan de hand van een app kan de gebruiker als nog zijn instellingen besturen. 
+
 **Test 5**
 
 _Moet de celsius meter (buiten) in of uit de zon?_
