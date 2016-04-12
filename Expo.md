@@ -2,7 +2,7 @@
 
 Voor de expo hoorde de workshop over het lasercutten bij onze voorbereiding omdat we hier al een prototype van het huis konden maken.
 
-Daarnaast hebben we ook nog een poster gemaakt met daarbij nog wat voordelen die ons concept biedt. We hebben gekozen voor de 'American-way' qua vormgeving. Het trekt namelijk de aandacht en is in één oogopslag duidelijk wat er staat. Het nadeel hiervan is dat het visueel niet heel mooi is. 
+Daarnaast hebben we ook nog een poster gemaakt met daarbij nog wat voordelen die ons concept biedt. We hebben gekozen voor de 'American-way' qua vormgeving en maken hier een dikke knipoog naar het gebruik van stockfotografie en de 'Tel Sell' cultuur. 
 
 Wat we vooral naar voren wouden brengen is dat alles automatisch gaat, het bijdraagt aan een groene wereld en dat je uiteindelijk goedkoper uit bent.
 
@@ -20,11 +20,11 @@ Bijdrage aan een groenere wereld:
 
 **De expo**
 
-Tijdens de expo kwamen er regelmatig mensen langs. Deze mensen vonden het concept heel innovatief en vonden het een interessant onderwerp.
+Tijdens de expo kwamen er regelmatig mensen langs. Deze mensen zagen zeker het nut van het concept en vonden het een interessant onderwerp. 
 
 _Ontvangen feedback:_
 * Meer temperatuur meters gebruiken voor een stabielere temperatuur. Nu schommelt de temperatuur namelijk heel veel heen en weer.
-* Mensen vinden het niet fijn dat ze het raam kunnen bedienen.  Geef het idee dat de gebruiker het zelf kan.
+* Mensen vinden het niet fijn dat ze het raam kunnen bedienen. Geef het idee dat de gebruiker het zelf kan.
 * Het concept meer naar de doelgroep studenten trekken.
 * Leerproces duidelijk maken, hoe pak je het de volgende keer aan?
 
