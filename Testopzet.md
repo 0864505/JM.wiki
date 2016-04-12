@@ -18,6 +18,10 @@ We hebben er daarom voor gekozen dat er een aan/uit switch moet komen waarmee je
 
 _Wat verschillende voorkeuren zou het systeem kunnen hebben? Hoe zou dit samen kunnen gaan? Hoe maken we het persoonlijk?_
 
+We kunnen elke gebruiker zijn persoonlijke temperatuur kunnen laten inzetten. Wanneer de gebruiker thuiskomt wordt de temperatuur naar zijn wens ingesteld.
+
+We kunnen het mogelijk maken dat je temperaturen met elkaar kan delen. Bijvoorbeeld als je vrouw ver weg is op een zakenreis in een hotel kunnen jullie dezelfde temperatuur aanzetten binnenshuis.
+
 **Test 3**
 
 _Hoe maken we het gebruikersvriendelijk, voornamelijk met kinderen_
