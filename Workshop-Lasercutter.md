@@ -12,7 +12,7 @@ Toen het ontwerp gemaakt was moesten we een houtsoort kiezen. Onze keuze was een
 
 ![](http://i.imgur.com/ZuxLJb5.png)
 
-Toen we het gesneden hadden was het niet helemaal goed gegaan deze eerste keer. Daardoor zagen we kans om ons een verbeterd design te geven zodat het makkelijk in elkaar te zetten is. We hebben gekozen om de randen met inkepingen te maken zodat het in elkaar past. Hopelijk hoeven we hierdoor geen lijm te gebruiken. Mocht het net niet strak genoeg zitten kunnen we later alsnog makkelijker lijmen dan zonder inkepingen. Het uitrekenen van de inkepingen was best lastig omdat het precies in elkaar moeten passen. 
+Toen we het gesneden hadden was het niet helemaal goed gegaan de eerste keer. Daardoor zagen we kans om ons huisje een verbeterd design te geven zodat het makkelijk in elkaar te zetten is. We hebben gekozen om de randen met inkepingen te maken zodat het in elkaar past. Hopelijk hoeven we hierdoor geen lijm te gebruiken. Mocht het net niet strak genoeg zitten kunnen we later alsnog makkelijker lijmen dan zonder inkepingen. Het uitrekenen van de inkepingen was best lastig omdat het precies in elkaar moeten passen. 
 
 **Resultaat**
 Het huisje is goed gelukt. Omdat we de ruimtes tussen de inkepingen iets te breed waren moesten we als nog houtlijm gebruiker om het huisje in elkaar te zetten. Het is was namelijk de bedoeling dat de inkepingen in elkaar zouden klemmen.
