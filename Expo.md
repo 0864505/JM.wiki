@@ -19,3 +19,16 @@ Bijdrage aan een groenere wereld:
 ![](http://i.imgur.com/mfrHBpK.png)
 
 **De expo**
+
+Tijdens de expo kwamen er regelmatig mensen langs. Deze mensen vonden het concept heel innovatief en vonden het een interessant onderwerp.
+
+_Ontvangen feedback:_
+* Meer temperatuur meters gebruiken voor een stabielere temperatuur. Nu schommelt de temperatuur namelijk heel veel heen en weer.
+* Mensen vinden het niet fijn dat ze het raam kunnen bedienen.  Geef het idee dat de gebruiker het zelf kan.
+* Het concept meer naar de doelgroep studenten trekken.
+* Leerproces duidelijk maken, hoe pak je het de volgende keer aan?
+
+![](http://i.imgur.com/LPyFVfI.jpg)
+![](http://i.imgur.com/EgNqg4J.jpg)
+![](http://i.imgur.com/ZZiKRJI.jpg)
+![](http://i.imgur.com/MBLlmBv.jpg)
