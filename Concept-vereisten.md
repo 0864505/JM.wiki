@@ -10,5 +10,3 @@ Het is eerst handig om te realiseren wat de Arduino Kit allemaal moet kunnen om 
   het raam kunnen open en ook weer kunnen sluiten wanneer de juiste temperatuur is bereikt. 
 - Dit bovenstaande proces moet ook gebeuren wanneer het binnen kouder is dan buiten en het moet binnen warmer 
   worden.
-
-We gaan nu testen hoe we de temperatuur gaan meten:
